@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+/* Font System - Consistent Typography */
+:root {
+  /* Font Families */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+}
+
+/* Base font setup */
+* {
+  font-family: var(--font-primary);
+}
+
+/* Typography Scale */
+.text-xs { font-size: 0.75rem; line-height: 1rem; }      /* 12px */
+.text-sm { font-size: 0.875rem; line-height: 1.25rem; }   /* 14px */
+.text-base { font-size: 1rem; line-height: 1.5rem; }      /* 16px */
+.text-lg { font-size: 1.125rem; line-height: 1.75rem; }   /* 18px */
+.text-xl { font-size: 1.25rem; line-height: 1.75rem; }    /* 20px */
+.text-2xl { font-size: 1.5rem; line-height: 2rem; }       /* 24px */
+.text-3xl { font-size: 1.875rem; line-height: 2.25rem; }  /* 30px */
+.text-4xl { font-size: 2.25rem; line-height: 2.5rem; }    /* 36px */
+
+/* Font Weights */
+.font-light { font-weight: 300; }
+.font-normal { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+
+/* Consistent Component Typography */
+.heading-1 {
+  @apply text-4xl font-bold text-gray-900;
+}
+
+.heading-2 {
+  @apply text-3xl font-semibold text-gray-800;
+}
+
+.heading-3 {
+  @apply text-2xl font-semibold text-gray-800;
+}
+
+.heading-4 {
+  @apply text-xl font-semibold text-gray-700;
+}
+
+.heading-5 {
+  @apply text-lg font-medium text-gray-700;
+}
+
+.heading-6 {
+  @apply text-base font-medium text-gray-700;
+}
+
+.body-large {
+  @apply text-lg text-gray-700;
+}
+
+.body-base {
+  @apply text-base text-gray-600;
+}
+
+.body-small {
+  @apply text-sm text-gray-600;
+}
+
+.body-xs {
+  @apply text-xs text-gray-500;
+}
+
+.label {
+  @apply text-sm font-medium text-gray-700;
+}
+
+.caption {
+  @apply text-xs text-gray-500;
+}
+
+/* Button Typography */
+.btn-primary {
+  @apply text-base font-medium;
+}
+
+.btn-secondary {
+  @apply text-sm font-medium;
+}
+
+.btn-small {
+  @apply text-sm font-medium;
+}
+
+/* Form Typography */
+.form-label {
+  @apply text-sm font-medium text-gray-700;
+}
+
+.form-input {
+  @apply text-base text-gray-900;
+}
+
+.form-help {
+  @apply text-xs text-gray-500;
+}
+
+.form-error {
+  @apply text-sm text-red-600;
+}
+
+/* Table Typography */
+.table-header {
+  @apply text-sm font-semibold text-gray-700;
+}
+
+.table-cell {
+  @apply text-sm text-gray-600;
+}
+
+/* Card Typography */
+.card-title {
+  @apply text-lg font-semibold text-gray-800;
+}
+
+.card-subtitle {
+  @apply text-sm font-medium text-gray-600;
+}
+
+.card-content {
+  @apply text-base text-gray-600;
+}
+
+/* Navigation Typography */
+.nav-item {
+  @apply text-sm font-medium text-gray-600;
+}
+
+.nav-item-active {
+  @apply text-sm font-semibold text-blue-600;
+}
+
+/* Custom utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
